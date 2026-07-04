@@ -1,0 +1,6 @@
+{
+  "name": "Alanji Computers And Services",
+  "description": "Premium IT accessories, computer hardware repair services, and high-security CCTV camera installation solutions in India.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
